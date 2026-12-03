@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using System.Collections;
 using UnityEngine.SceneManagement;
@@ -8,6 +9,8 @@ public class MainMenuController : MonoBehaviour
     public TrainMovement trainMovement;
     public Transform leftDoor;
     public Transform rightDoor;
+
+    public AudioSource doorAudio;
 
     public Transform mainCamera;
     public Transform cameraDestination;
@@ -46,6 +49,13 @@ public class MainMenuController : MonoBehaviour
 
         Vector3 rightTarget = rightDoor.localPosition
             + Vector3.right * doorDistance;
+
+        // Play the door-opening sound.
+        if (doorAudio != null)
+        {
+            doorAudio.Play();
+            yield return new WaitForSeconds(0.7f);
+        }
 
         while (leftDoor.localPosition != leftTarget ||
                rightDoor.localPosition != rightTarget)
@@ -105,7 +115,6 @@ public class MainMenuController : MonoBehaviour
 
         fadePanel.color = Color.black;
     }
-
 
     IEnumerator MoveTo(Vector3 target)
     {

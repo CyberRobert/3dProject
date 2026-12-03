@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class TrainMovement : MonoBehaviour
@@ -10,6 +11,22 @@ public class TrainMovement : MonoBehaviour
 
     private bool stopping = false;
     public bool IsStopped { get; private set; }
+
+    private AudioSource trainAudio;
+    private float originalVolume;
+
+    public AudioSource brakeAudio;
+    private bool brakeSoundPlayed = false;
+
+    void Start()
+    {
+        trainAudio = GetComponent<AudioSource>();
+
+        if (trainAudio != null)
+        {
+            originalVolume = trainAudio.volume;
+        }
+    }
 
     void Update()
     {
@@ -24,6 +41,23 @@ public class TrainMovement : MonoBehaviour
             currentSpeed = speed * Mathf.Clamp(
                 distance / brakingDistance, 0.1f, 1f);
 
+            if (distance <= brakingDistance &&
+                !brakeSoundPlayed)
+            {
+                if (brakeAudio != null)
+                {
+                    brakeAudio.Play();
+                }
+
+                brakeSoundPlayed = true;
+            }
+
+            if (trainAudio != null)
+            {
+                trainAudio.volume = originalVolume *
+                    Mathf.Clamp01(distance / brakingDistance);
+            }
+
             if (distance <= currentSpeed * Time.deltaTime)
             {
                 Vector3 position = transform.position;
@@ -31,6 +65,17 @@ public class TrainMovement : MonoBehaviour
                 transform.position = position;
 
                 IsStopped = true;
+
+                if (trainAudio != null)
+                {
+                    trainAudio.Stop();
+                }
+
+                if (brakeAudio != null)
+                {
+                    brakeAudio.Stop();
+                }
+
                 return;
             }
         }
