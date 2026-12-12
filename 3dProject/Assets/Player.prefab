@@ -197,7 +197,7 @@ Transform:
   m_GameObject: {fileID: 4107352020102842919}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0.8, z: 0}
   m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -284,7 +284,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   controller: {fileID: 6095405894575602040}
-  speed: 12
+  speed: 4
   gravity: -19.62
   jumpHeight: 3
   groundCheck: {fileID: 4991204149295856654}
