@@ -5,7 +5,7 @@ CS583 - 3D Project (Group Project)
 "Nightmare Station"
 
 Robert Pickell - art / story line  
-Steven To - level design / music  
+Steven To - level design / map design / music  
 Christian Cate - level design / UI  
 Kristine Alba - art / story line  
 
