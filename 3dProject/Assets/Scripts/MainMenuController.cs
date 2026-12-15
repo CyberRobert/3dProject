@@ -94,7 +94,7 @@ public class MainMenuController : MonoBehaviour
 
         yield return StartCoroutine(FadeToBlack());
 
-        SceneManager.LoadScene("firstPerson");
+        SceneManager.LoadScene("station1+player");
     }
 
     IEnumerator FadeToBlack()
