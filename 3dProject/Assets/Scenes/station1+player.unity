@@ -796,6 +796,7 @@ MonoBehaviour:
   returnSpeed: 3
   waypointDistance: 0.15
   returnWaypoints:
+  - {fileID: 1178852621}
   - {fileID: 1166242363}
   - {fileID: 905573280}
   mouseMovement: {fileID: 272847128}
@@ -1238,7 +1239,7 @@ MonoBehaviour:
   - objectName: ShadowPeople
     normalPrefab: {fileID: 351140560902142568, guid: 838e53b12baaa8a458b5cdd6894b3aab, type: 3}
     specialPrefab: {fileID: 8370558144473937934, guid: 134fede841fae85468f081a3492c7566, type: 3}
-    specialChance: 100
+    specialChance: 50
     spawnPoint: {fileID: 3671367185760873944}
 --- !u!4 &411459135
 Transform:
@@ -3587,7 +3588,7 @@ GameObject:
   m_Component:
   - component: {fileID: 905573280}
   m_Layer: 0
-  m_Name: Waypoint2
+  m_Name: Waypoint3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5067,7 +5068,7 @@ MonoBehaviour:
   fadeDuration: 1
   resultDisplayTime: 1
   visionDimOverlay: {fileID: 1251245378}
-  dimAmountEveryTwoCorrect: 0.56
+  dimAmountEveryTwoCorrect: 0.315
   maximumVisionDim: 1
   trainHornAudio: {fileID: 590083763}
   questionMusicAudio: {fileID: 496693063}
@@ -5105,7 +5106,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1166242363}
   m_Layer: 0
-  m_Name: Waypoint1
+  m_Name: Waypoint2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5119,8 +5120,39 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1166242362}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1178852620
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1178852621}
+  m_Layer: 0
+  m_Name: Waypoint1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1178852621
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1178852620}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
+  m_LocalPosition: {x: 0, y: 1, z: 15.95}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12405,7 +12437,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6280199922844970088, guid: d11fb6f3c96df40448aa183a990da3c0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 6280199922844970088, guid: d11fb6f3c96df40448aa183a990da3c0, type: 3}
       propertyPath: m_LocalPosition.y
@@ -15452,6 +15484,7 @@ SceneRoots:
   - {fileID: 7432268439198452101}
   - {fileID: 8313122322580100254}
   - {fileID: 986659073}
+  - {fileID: 1178852621}
   - {fileID: 1166242363}
   - {fileID: 905573280}
   - {fileID: 72042264}
