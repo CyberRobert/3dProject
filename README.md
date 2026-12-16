@@ -23,16 +23,16 @@ You fall asleep on a train and wake up completely abandoned. The front windshiel
 
 ### Scene Management
 4 scenes (blackout between scenes)\
-  1 Main Menu (used to start the game)
-    -Add an intro tint for players to select start or volume options
-    -Add elevator music for intro; stop once game starts
-  1 Scene to study the regular station
-    -There's still a timer
-    -Only normal objects
-  1 Scene for the strange station
-    -Will or will not have an anomaly
-  1 scene for “You Escaped”, otherwise known as the win condition
-    -In this scene, walk to a well-lit station and finally go up the stairs to indicate the player made it home
+- 1 Main Menu (used to start the game)
+  - Add an intro tint for players to select start or volume options
+  -Add elevator music for intro; stop once game starts
+- 1 Scene to study the regular station
+  -There's still a timer
+  -Only normal objects
+- 1 Scene for the strange station
+  -Will or will not have an anomaly
+- 1 scene for “You Escaped”, otherwise known as the win condition
+  -In this scene, walk to a well-lit station and finally go up the stairs to indicate the player made it home
 
 ### Bonus
 - Alternate win condition: Find the phone
