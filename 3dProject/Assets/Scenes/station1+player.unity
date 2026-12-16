@@ -3391,7 +3391,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 863c90d6b3951064cab959be4133ae4d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  correctGuessesNeeded: 3
+  correctGuessesNeeded: 2
 --- !u!4 &737699901
 Transform:
   m_ObjectHideFlags: 0
