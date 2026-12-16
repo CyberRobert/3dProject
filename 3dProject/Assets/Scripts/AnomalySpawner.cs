@@ -47,11 +47,23 @@ public class AnomalySpawner : MonoBehaviour
                 ? variant.specialPrefab
                 : variant.normalPrefab;
 
-            Instantiate(
+            GameObject spawnedObject = Instantiate(
                 prefabToSpawn,
                 location.position,
                 location.rotation
             );
+
+            if (spawnedObject.CompareTag("Anomaly"))
+            {
+                if (AnomalyCounter.Instance != null)
+                {
+                    AnomalyCounter.Instance.RegisterAnomaly();
+                }
+                else
+                {
+                    Debug.LogWarning("No AnomalyCounter exists in the scene.");
+                }
+            }
         }
     }
 }
