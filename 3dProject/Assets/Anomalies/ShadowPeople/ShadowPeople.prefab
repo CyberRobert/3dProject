@@ -2887,7 +2887,7 @@ GameObject:
   - component: {fileID: 6926789381038806089}
   m_Layer: 0
   m_Name: ShadowPeople
-  m_TagString: Untagged
+  m_TagString: Anomaly
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
