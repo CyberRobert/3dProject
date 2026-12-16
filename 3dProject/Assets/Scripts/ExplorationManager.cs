@@ -25,8 +25,14 @@ public class ExplorationManager : MonoBehaviour
     public float fadeDuration = 1f;
     public float resultDisplayTime = 1f;
 
-    [Header("Scenes")]
-    public string nextSceneName = "NextScene";
+    [Header("Vision Dimming")]
+    public UnityEngine.UI.Image visionDimOverlay;
+
+    [Range(0f, 1f)]
+    public float dimAmountEveryTwoCorrect = 0.12f;
+
+    [Range(0f, 1f)]
+    public float maximumVisionDim = 0.6f;
 
     private float timeRemaining;
     private bool timerRunning = true;
@@ -38,6 +44,14 @@ public class ExplorationManager : MonoBehaviour
 
         yesNoPanel.SetActive(false);
         countPanel.SetActive(false);
+
+        UpdateVisionDimming();
+
+        if (fadePanel != null)
+        {
+            fadePanel.color = new Color(0f, 0f, 0f, 0f);
+            fadePanel.raycastTarget = false;
+        }
 
         if (inputErrorText != null)
         {
@@ -173,16 +187,55 @@ public class ExplorationManager : MonoBehaviour
 
         bool answerIsCorrect = playerAnswer == actualAnswer;
 
+        bool hasWon = false;
+
+        if (answerIsCorrect)
+        {
+            int correctGuessTotal =
+                GameSession.Instance.AddCorrectGuess();
+
+            hasWon =
+                correctGuessTotal >=
+                GameSession.Instance.CorrectGuessesNeeded;
+        }
+
         Debug.Log(
             "Player answer: " + playerAnswer +
             " | Actual answer: " + actualAnswer +
-            " | Correct: " + answerIsCorrect
+            " | Correct: " + answerIsCorrect +
+            " | Won: " + hasWon
         );
 
-        StartCoroutine(ShowResultAndLoadScene(answerIsCorrect));
+        StartCoroutine(ShowResultAndLoadScene(answerIsCorrect, hasWon));
     }
 
-    private IEnumerator ShowResultAndLoadScene(bool answerIsCorrect)
+    private void UpdateVisionDimming()
+    {
+        if (visionDimOverlay == null)
+            return;
+
+        int correctGuesses =
+            GameSession.Instance.CorrectGuesses;
+
+        int dimmingStages =
+            correctGuesses / 2;
+
+        float alpha =
+            dimmingStages * dimAmountEveryTwoCorrect;
+
+        alpha = Mathf.Clamp(alpha, 0f, maximumVisionDim);
+
+        visionDimOverlay.color = new Color(
+            0f,
+            0f,
+            0f,
+            alpha
+        );
+
+        visionDimOverlay.raycastTarget = false;
+    }
+
+    private IEnumerator ShowResultAndLoadScene(bool answerIsCorrect, bool hasWon)
     {
         Color resultColor;
 
@@ -191,19 +244,30 @@ public class ExplorationManager : MonoBehaviour
         if (answerIsCorrect)
         {
             resultColor = Color.green;
-            sceneToLoad = nextSceneName;
         }
         else
         {
             resultColor = Color.red;
-            sceneToLoad = nextSceneName;
         }
 
-        yield return StartCoroutine(FadeToColor(resultColor));
+        if (hasWon)
+        {
+            sceneToLoad = "EndingScene";
+        }
+        else
+        {
+            sceneToLoad = "station1+player";
+        }
 
-        yield return new WaitForSeconds(resultDisplayTime);
+        yield return StartCoroutine(
+            FadeToColor(resultColor)
+        );
 
-        yield return StartCoroutine(FadeColorToBlack(resultColor));
+        yield return new WaitForSeconds(1f);
+
+        yield return StartCoroutine(
+            FadeColorToBlack(resultColor)
+        );
 
         SceneManager.LoadScene(sceneToLoad);
     }

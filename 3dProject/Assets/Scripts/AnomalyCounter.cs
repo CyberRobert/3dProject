@@ -8,6 +8,8 @@ public class AnomalyCounter : MonoBehaviour
 
     private void Awake()
     {
+        AnomalyCount = 0;
+
         if (Instance != null && Instance != this)
         {
             Destroy(gameObject);
