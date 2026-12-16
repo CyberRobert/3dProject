@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using System.Collections;
 using UnityEngine.SceneManagement;
@@ -28,6 +29,10 @@ public class MainMenuController : MonoBehaviour
             return;
 
         gameStarting = true;
+
+        // Reset progress for a new game.
+        SecretEndingProgress.ResetProgress();
+        OpeningDialogue.ResetDialogue();
 
         GetComponent<Canvas>().enabled = false;
 
