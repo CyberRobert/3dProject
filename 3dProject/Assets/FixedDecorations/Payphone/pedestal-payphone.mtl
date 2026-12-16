@@ -1,0 +1,85 @@
+# Materials for pedestal-payphone.obj
+
+newmtl Steel_Brushed
+Kd 0.7608 0.7726 0.7882
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 490
+Pr 0.3
+Pm 1
+illum 2
+
+newmtl Chrome
+Kd 0.8471 0.8549 0.8627
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 774.4
+Pr 0.12
+Pm 1
+illum 2
+
+newmtl Black_Steel
+Kd 0.1137 0.1216 0.1333
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 302.5
+Pr 0.45
+Pm 0.6
+illum 2
+
+newmtl Black_Plastic
+Kd 0.0784 0.0784 0.0784
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 360
+Pr 0.4
+Pm 0
+illum 2
+
+newmtl Display
+Kd 0.1255 0.251 0.1804
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 774.4
+Pr 0.12
+Pm 0
+illum 2
+
+newmtl Sign
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 422.5
+Pr 0.35
+Pm 0
+illum 2
+map_Kd pedestal-payphone-sign.jpg
+
+newmtl Paint_Slate
+Kd 0.2039 0.2588 0.3098
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 336.4
+Pr 0.42
+Pm 0.3
+illum 2
+
+newmtl Concrete
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 10
+Pr 0.9
+Pm 0
+illum 2
+map_Kd pedestal-payphone-conc.jpg
+map_Bump -bm 1 pedestal-payphone-conc_normal.jpg
+
+newmtl Light
+Kd 0.9843 0.9725 0.9333
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 490
+Pr 0.3
+Pm 0
+illum 2
