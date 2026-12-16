@@ -2353,7 +2353,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7b1ad5bfccff38f498c912663ca095ef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  explorationTime: 10
+  explorationTime: 60
   timerText: {fileID: 251170598}
   returnToTrain: {fileID: 272847127}
   yesNoPanel: {fileID: 86025127}
