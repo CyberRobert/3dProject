@@ -34,6 +34,16 @@ public class ExplorationManager : MonoBehaviour
     [Range(0f, 1f)]
     public float maximumVisionDim = 0.6f;
 
+    [Header("Audio")]
+    public AudioSource trainHornAudio;
+    public AudioSource questionMusicAudio;
+
+    private bool hornPlayed = false;
+
+    [Header("Scene Mode")]
+    public bool studyStationMode = false;
+    public string studyReturnSceneName = "station1+player";
+
     private float timeRemaining;
     private bool timerRunning = true;
     private bool questionActive = false;
@@ -42,28 +52,32 @@ public class ExplorationManager : MonoBehaviour
     {
         timeRemaining = explorationTime;
 
-        yesNoPanel.SetActive(false);
-        countPanel.SetActive(false);
+        if (!studyStationMode)
+        {
+            if (yesNoPanel != null)
+            {
+                yesNoPanel.SetActive(false);
+            }
+
+            if (countPanel != null)
+            {
+                countPanel.SetActive(false);
+            }
+        }
+
+        if (timerText != null)
+        {
+            timerText.gameObject.SetActive(true);
+        }
 
         UpdateVisionDimming();
+        UpdateTimerText();
 
         if (fadePanel != null)
         {
             fadePanel.color = new Color(0f, 0f, 0f, 0f);
             fadePanel.raycastTarget = false;
         }
-
-        if (inputErrorText != null)
-        {
-            inputErrorText.text = "";
-        }
-
-        if (fadePanel != null)
-        {
-            fadePanel.color = new Color(0f, 0f, 0f, 0f);
-        }
-
-        UpdateTimerText();
     }
 
     private void Update()
@@ -99,6 +113,16 @@ public class ExplorationManager : MonoBehaviour
     {
         Debug.Log("Time expired. Returning player to train.");
 
+        if (!hornPlayed)
+        {
+            hornPlayed = true;
+
+            if (trainHornAudio != null)
+            {
+                trainHornAudio.Play();
+            }
+        }
+
         if (returnToTrain != null)
         {
             returnToTrain.BeginReturn();
@@ -117,7 +141,19 @@ public class ExplorationManager : MonoBehaviour
             timerText.gameObject.SetActive(false);
         }
 
-        yesNoPanel.SetActive(true);
+        if (studyStationMode)
+        {
+            StartCoroutine(FinishStudyStation());
+            return;
+        }
+
+        StartQuestionMusic();
+
+        if (yesNoPanel != null)
+        {
+            yesNoPanel.SetActive(true);
+        }
+
         questionActive = true;
     }
 
@@ -214,6 +250,9 @@ public class ExplorationManager : MonoBehaviour
         if (visionDimOverlay == null)
             return;
 
+        if (GameSession.Instance == null)
+            return;
+
         int correctGuesses =
             GameSession.Instance.CorrectGuesses;
 
@@ -269,6 +308,7 @@ public class ExplorationManager : MonoBehaviour
             FadeColorToBlack(resultColor)
         );
 
+        StopQuestionMusic();
         SceneManager.LoadScene(sceneToLoad);
     }
 
@@ -327,5 +367,66 @@ public class ExplorationManager : MonoBehaviour
         }
 
         fadePanel.color = Color.black;
+    }
+
+    private IEnumerator FinishStudyStation()
+    {
+        yield return new WaitForSeconds(0.5f);
+
+        if (fadePanel != null)
+        {
+            yield return StartCoroutine(FadeToBlack());
+        }
+
+        StopQuestionMusic();
+        SceneManager.LoadScene(studyReturnSceneName);
+    }
+
+    private IEnumerator FadeToBlack()
+    {
+        float elapsed = 0f;
+
+        fadePanel.raycastTarget = true;
+
+        while (elapsed < fadeDuration)
+        {
+            elapsed += Time.deltaTime;
+
+            float alpha = Mathf.Clamp01(
+                elapsed / fadeDuration
+            );
+
+            fadePanel.color = new Color(
+                0f,
+                0f,
+                0f,
+                alpha
+            );
+
+            yield return null;
+        }
+
+        fadePanel.color = Color.black;
+    }
+
+    private void StartQuestionMusic()
+    {
+        if (questionMusicAudio == null)
+            return;
+
+        questionMusicAudio.loop = true;
+
+        if (!questionMusicAudio.isPlaying)
+        {
+            questionMusicAudio.Play();
+        }
+    }
+
+    private void StopQuestionMusic()
+    {
+        if (questionMusicAudio != null)
+        {
+            questionMusicAudio.Stop();
+        }
     }
 }
