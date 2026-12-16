@@ -320,7 +320,7 @@ GameObject:
   - component: {fileID: 411459135}
   - component: {fileID: 411459134}
   m_Layer: 0
-  m_Name: ObjectSpawnwer
+  m_Name: ObjectSpawner
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -484,6 +484,115 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!1 &1160726869
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1160726870}
+  - component: {fileID: 1160726873}
+  - component: {fileID: 1160726872}
+  - component: {fileID: 1160726871}
+  m_Layer: 0
+  m_Name: SubwayMap_Decoration
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1160726870
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160726869}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -0.52}
+  m_LocalScale: {x: 0.213184, y: 0.675, z: 2}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7432268439198452102}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &1160726871
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160726869}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 0
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1160726872
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160726869}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 3424c20673337fb4081526aa47dcc24d, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1160726873
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160726869}
+  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!4 &1216944108 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1030299467362359391, guid: eb82ee0d0c6bd1646a64046c5cee3bd1, type: 3}
@@ -574,7 +683,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 589548137939768078, guid: 940c1a2004a291d4e955267c0d87ba6d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.111
+      value: 8.61
       objectReference: {fileID: 0}
     - target: {fileID: 589548137939768078, guid: 940c1a2004a291d4e955267c0d87ba6d, type: 3}
       propertyPath: m_LocalPosition.y
@@ -710,7 +819,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1030299467362359391, guid: eb82ee0d0c6bd1646a64046c5cee3bd1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.7934
+      value: -9.62
       objectReference: {fileID: 0}
     - target: {fileID: 1030299467362359391, guid: eb82ee0d0c6bd1646a64046c5cee3bd1, type: 3}
       propertyPath: m_LocalPosition.y
@@ -5212,6 +5321,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1003845490348158714, guid: d070a6c8cd6a96b418e51c84bc0a7157, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b4df22abf69ab3f4793b69df511d087b, type: 2}
+    - target: {fileID: 1132552628858924960, guid: d070a6c8cd6a96b418e51c84bc0a7157, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b4df22abf69ab3f4793b69df511d087b, type: 2}
+    - target: {fileID: 2651576352191926366, guid: d070a6c8cd6a96b418e51c84bc0a7157, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e1347667dbf0eb545bbdf7f8572903c6, type: 2}
+    - target: {fileID: 5014509765457177520, guid: d070a6c8cd6a96b418e51c84bc0a7157, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e1347667dbf0eb545bbdf7f8572903c6, type: 2}
     - target: {fileID: 6785253192288506220, guid: d070a6c8cd6a96b418e51c84bc0a7157, type: 3}
       propertyPath: m_Name
       value: SubwayTerrain
@@ -5258,12 +5383,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 8364432547208744227, guid: d070a6c8cd6a96b418e51c84bc0a7157, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1160726870}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3979106062349745604, guid: d070a6c8cd6a96b418e51c84bc0a7157, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: d070a6c8cd6a96b418e51c84bc0a7157, type: 3}
+--- !u!4 &7432268439198452102 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8364432547208744227, guid: d070a6c8cd6a96b418e51c84bc0a7157, type: 3}
+  m_PrefabInstance: {fileID: 7432268439198452101}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &7445896758548688304
 GameObject:
   m_ObjectHideFlags: 0
