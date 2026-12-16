@@ -572,17 +572,17 @@ MonoBehaviour:
   - objectName: Vending Machine
     normalPrefab: {fileID: 5386799891384543181, guid: 0e3d8fcaa763b6942aee0769b6f1f6ee, type: 3}
     specialPrefab: {fileID: 6084299234489446791, guid: ac2df8c4ded41ee4f9a9c5692cb572bf, type: 3}
-    specialChance: 40
+    specialChance: 0
     spawnPoint: {fileID: 678718697}
   - objectName: Poster_Safety
     normalPrefab: {fileID: 3762002844304998027, guid: c7b5f69e328a2bd4b9472e3cc444524f, type: 3}
     specialPrefab: {fileID: 866725926572721842, guid: d22e2869eceac92469cfbe108fc3f390, type: 3}
-    specialChance: 47
+    specialChance: 0
     spawnPoint: {fileID: 1216944108}
   - objectName: Poster_Travel
     normalPrefab: {fileID: 3762002844304998027, guid: 3261625befb39e7419fd2ca21909300d, type: 3}
     specialPrefab: {fileID: 9047735093443251896, guid: 450e58657bd43364ca7d06f4247a3f2e, type: 3}
-    specialChance: 52
+    specialChance: 0
     spawnPoint: {fileID: 685531180}
 --- !u!4 &411459135
 Transform:
@@ -863,7 +863,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7b1ad5bfccff38f498c912663ca095ef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  explorationTime: 10
+  explorationTime: 100
   timerText: {fileID: 251170598}
   returnToTrain: {fileID: 272847127}
   yesNoPanel: {fileID: 0}
@@ -876,6 +876,8 @@ MonoBehaviour:
   visionDimOverlay: {fileID: 1251245378}
   dimAmountEveryTwoCorrect: 0.67
   maximumVisionDim: 1
+  studyStationMode: 1
+  studyReturnSceneName: station1+player
 --- !u!4 &1151613460
 Transform:
   m_ObjectHideFlags: 0
