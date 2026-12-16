@@ -1091,13 +1091,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playerCamera: {fileID: 0}
   shadowVisual: {fileID: 4312622490956485094}
+  facePlayer: 1
   peripheralWidth: 0.3
   disappearDelay: 0.2
   fastTurnThreshold: 120
   reappearDelay: 5
   obstacleLayers:
     serializedVersion: 2
-    m_Bits: 128
+    m_Bits: 0
   visibilityPoints:
   - {fileID: 1159004785232162093}
   - {fileID: 3227054633387411814}
