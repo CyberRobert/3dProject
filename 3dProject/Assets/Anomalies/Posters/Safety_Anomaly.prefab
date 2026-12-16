@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Safety_Anomaly
       objectReference: {fileID: 0}
+    - target: {fileID: 3762002844304998027, guid: c7b5f69e328a2bd4b9472e3cc444524f, type: 3}
+      propertyPath: m_TagString
+      value: Anomaly
+      objectReference: {fileID: 0}
     - target: {fileID: 4934374657108207999, guid: c7b5f69e328a2bd4b9472e3cc444524f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
