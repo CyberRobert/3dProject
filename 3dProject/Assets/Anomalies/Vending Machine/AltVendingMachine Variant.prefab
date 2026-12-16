@@ -96,6 +96,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AltVendingMachine Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 5386799891384543181, guid: 0e3d8fcaa763b6942aee0769b6f1f6ee, type: 3}
+      propertyPath: m_TagString
+      value: Anomaly
+      objectReference: {fileID: 0}
     - target: {fileID: 5477150908972757817, guid: 0e3d8fcaa763b6942aee0769b6f1f6ee, type: 3}
       propertyPath: m_LocalPosition.x
       value: 34.840874

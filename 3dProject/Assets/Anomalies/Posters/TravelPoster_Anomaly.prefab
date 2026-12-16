@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TravelPoster_Anomaly
       objectReference: {fileID: 0}
+    - target: {fileID: 3762002844304998027, guid: 3261625befb39e7419fd2ca21909300d, type: 3}
+      propertyPath: m_TagString
+      value: Anomaly
+      objectReference: {fileID: 0}
     - target: {fileID: 4934374657108207999, guid: 3261625befb39e7419fd2ca21909300d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
