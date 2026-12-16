@@ -1670,6 +1670,11 @@ MonoBehaviour:
     specialPrefab: {fileID: 5507378043716391032, guid: bbcc6ee9f778c934db7e8f7c850731dc, type: 3}
     specialChance: 40
     spawnPoint: {fileID: 1158227366}
+  - objectName: ShadowPeople
+    normalPrefab: {fileID: 0}
+    specialPrefab: {fileID: 9155604056859531019, guid: 838e53b12baaa8a458b5cdd6894b3aab, type: 3}
+    specialChance: 100
+    spawnPoint: {fileID: 1158227366}
 --- !u!4 &411459135
 Transform:
   m_ObjectHideFlags: 0
