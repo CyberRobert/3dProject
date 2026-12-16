@@ -4,31 +4,36 @@ CS583 - 3D Project (Group Project)
 
 "Nightmare Station"
 
-Robert Pickell - art / story line  
-Steven To - level design / map design / music  
-Christian Cate - level design / UI  
-Kristine Alba - art / story line  
+Robert Pickell - art / storyline / asset design
+Steven To - level design / map design / asset management / music  
+Christian Cate - UI / asset design
+Kristine Alba - art / map design / storyline / asset design
 
 ### Description
-Horror/Suspence based game, where anomalies are involved, on a subway train station and the carts of the train. The gameplay will be you arriving in a train station, explore the train station for anomalies and decide if there is one or not after exploring each station, decide correctly a couple of times in a row and you will pass the game.
+Horror/Suspense based game, where anomalies are involved, in a subway train station. The gameplay will be you arriving at a train station, exploring the train station for anomalies and deciding if there are any or not; if you decide a certain number of times correctly, you will pass the game. If you are wrong, you are stuck in an infinite loop.
 
 ### Main Concept
-You spawn in the last car of a train. The goal is to get back to your station to go home. You must traverse through all the train cars to unlock the driver's compartment, then you steer back to your station and go home.\
-At every stop, you leave the car and check the train station for any anomalies. Afterwards, you head back into the train, and a system window pops up asking if you found any anomalies. (possibly add a “What was the anomaly?” if answered yes)\
-If you answer yes, then…\
-If you answer no, then…
+You spawn in the last car of a train. The goal is to get back to your station to go home. But you need to have a keen eye to navigate the strange (or not) stations.\
+At every stop, you leave the car and check the train station for any anomalies. Afterwards, you head back into the train, and a system window pops up asking if you found any anomalies. The window asks “What was the anomaly?” if answered yes then you are taken to a panel that asks how many you saw.
+If you answer correctly, the screen fades to green, then onto the next station.\
+If you answer incorrectly, the screen fades to red, then onto the next station.
 
 ### Storyline
-You fall asleep on a train and wake up completely abandoned. The TV turns on to tell you the train has automated stops, and you need to get to the front to head back home. But there is something strange about the train stations. If you fail at any point, go to the “game over” scene in which you run back to the train
+You fall asleep on a train and wake up completely abandoned. The front windshield displays words telling you the train has automated stops, and you need to memorize these stations on your way back home. But something is strange about the stations, and you notice a timer. You find yourself stuck in an infinite loop of these stations until you find the pattern.
 
 ### Scene Management
-6 scenes (blackout between scenes)\
-1 scene for the train and the connected cars (used as lobby)
-  -Add an intro tint for players to select start or volume options
-  -Add elevator music for intro; stop once game starts
-4 different scenes for each station
-  -Will or will not have anomaly
-1 scene for “Game Over” or “You Lose”
-  -Add restart or main menu
-1 scene for “You Made It Home” or “You Win”
-  -Scene could show doors opening to a calm neighborhood to indicate player made it home
+4 scenes (blackout between scenes)\
+  1 Main Menu (used to start the game)
+    -Add an intro tint for players to select start or volume options
+    -Add elevator music for intro; stop once game starts
+  1 Scene to study the regular station
+    -There's still a timer
+    -Only normal objects
+  1 Scene for the strange station
+    -Will or will not have an anomaly
+  1 scene for “You Escaped”, otherwise known as the win condition
+    -In this scene, walk to a well-lit station and finally go up the stairs to indicate the player made it home
+
+### Bonus
+- Alternate win condition: Find the phone
+- Alternate win condition: Find the true number or anomalies
