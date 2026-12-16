@@ -18,6 +18,11 @@ public class EndingSceneController : MonoBehaviour
     public AudioSource brakeAudio;
     public AudioSource doorAudio;
 
+    [Header("Inner Dialogue")]
+    public InnerDialogueManager dialogueManager;
+    public float dialogueDelay = 1f;
+    public float timeBetweenDialogues = 6f;
+
     void Start()
     {
         playerMovement.enabled = false;
@@ -80,6 +85,23 @@ public class EndingSceneController : MonoBehaviour
 
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+
+        if (dialogueManager != null)
+        {
+            yield return new WaitForSeconds(dialogueDelay);
+
+            dialogueManager.ShowDialogue(
+                "I think I made it out of that creepy station."
+            );
+
+            yield return new WaitForSeconds(timeBetweenDialogues);
+
+            if (playerMovement.enabled)
+            {
+                dialogueManager.ShowDialogue(
+                    "I need to get out of here and head to the exit."
+                );
+            }
+        }
     }
 }
-
