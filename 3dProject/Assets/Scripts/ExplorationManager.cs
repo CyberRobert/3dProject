@@ -9,6 +9,10 @@ public class ExplorationManager : MonoBehaviour
     public float explorationTime = 60f;
     public TMP_Text timerText;
 
+    [Header("Difficulty")]
+    public float timeLostEveryTwoCorrect = 15f;
+    public float minimumExplorationTime = 10f;
+
     [Header("Player Return")]
     public ReturnToTrain returnToTrain;
 
@@ -51,6 +55,20 @@ public class ExplorationManager : MonoBehaviour
     private void Start()
     {
         timeRemaining = explorationTime;
+
+        if (GameSession.Instance != null)
+        {
+            int difficultyStages =
+                GameSession.Instance.CorrectGuesses / 2;
+
+            float timePenalty =
+                difficultyStages * timeLostEveryTwoCorrect;
+
+            timeRemaining = Mathf.Max(
+                explorationTime - timePenalty,
+                minimumExplorationTime
+            );
+        }
 
         if (!studyStationMode)
         {
