@@ -1247,7 +1247,7 @@ MonoBehaviour:
     specialChance: 55
     spawnPoint: {fileID: 392450364}
   - objectName: ShadowPeople
-    normalPrefab: {fileID: 351140560902142568, guid: 838e53b12baaa8a458b5cdd6894b3aab, type: 3}
+    normalPrefab: {fileID: 3878154940791929889, guid: ed348507fa1301d48ac71abdceded373, type: 3}
     specialPrefab: {fileID: 8370558144473937934, guid: 134fede841fae85468f081a3492c7566, type: 3}
     specialChance: 40
     spawnPoint: {fileID: 3671367185760873944}
@@ -11257,7 +11257,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1.7}
+  m_Size: {x: 1, y: 1, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &2395121526976061351
 GameObject:
@@ -12771,7 +12771,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 0.7}
+  m_Size: {x: 1, y: 1, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!65 &4227748606388757182
 BoxCollider:
@@ -14021,7 +14021,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1.7}
+  m_Size: {x: 1, y: 1, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!33 &6637245478960772914
 MeshFilter:
@@ -14129,7 +14129,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1.7}
+  m_Size: {x: 1, y: 1, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!33 &6719809928410223113
 MeshFilter:
@@ -14578,7 +14578,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1.7}
+  m_Size: {x: 1, y: 1, z: 2}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!33 &7557348109746171635
 MeshFilter:
