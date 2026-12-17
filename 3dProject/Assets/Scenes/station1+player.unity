@@ -798,7 +798,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   characterController: {fileID: 272847126}
-  returnSpeed: 3
+  returnSpeed: 5
   waypointDistance: 0.15
   returnWaypoints:
   - {fileID: 1178852621}
