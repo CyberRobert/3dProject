@@ -8025,8 +8025,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playerCamera: {fileID: 2087868385}
   interactionDistance: 2.5
-  playerMovement: {fileID: 0}
-  mouseMovement: {fileID: 0}
+  playerMovement: {fileID: 272847129}
+  mouseMovement: {fileID: 272847128}
   payphonePanel: {fileID: 329375570}
   phoneNumberNote: {fileID: 37129494}
   dialedNumberText: {fileID: 1528259333}
